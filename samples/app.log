@@ -1,0 +1,6 @@
+2026-03-17T01:00:01Z INFO  Service started
+2026-03-17T01:00:12Z INFO  Heartbeat ok
+2026-03-17T01:01:03Z WARN  Retrying upstream connection
+2026-03-17T01:01:08Z ERROR Backup job failed: insufficient disk space
+2026-03-17T01:01:09Z INFO  Alert raised to ops channel
+2026-03-17T01:02:00Z ERROR Restore blocked until capacity available
