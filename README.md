@@ -66,4 +66,4 @@ python3 -m unittest discover -s tests -v
 
 ## Author
 
-Matthew Gray (`cutterofstones`) — built for learning and job applications.
+cutterofstones
