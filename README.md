@@ -1,5 +1,8 @@
 # python-log-triage
 
+[![CI](https://github.com/cutterofstones/python-log-triage/actions/workflows/ci.yml/badge.svg)](https://github.com/cutterofstones/python-log-triage/actions/workflows/ci.yml)
+
+
 Tiny **Python 3** CLI to triage a simple `TIMESTAMP LEVEL message` log.
 
 Sanitised portfolio / lab demo — not production tooling from any employer.
